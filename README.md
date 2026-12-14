@@ -2,7 +2,9 @@
 
 > Turns lecture notes or a textbook section into a quiz in seconds, marks it, and gives each student personal tutor feedback.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ibru8171/ai-quiz-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/ibru8171/ai-quiz-generator/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![📝 AI Quiz Generator & Tutor screenshot](docs/screenshot.png)
 
 ## The problem it solves
 

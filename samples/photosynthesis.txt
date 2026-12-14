@@ -1,0 +1,9 @@
+Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy. It takes place mainly in the chloroplasts of leaf cells. Chloroplasts contain a green pigment called chlorophyll, which absorbs red and blue light and reflects green light.
+
+The overall equation shows that carbon dioxide and water, in the presence of light, produce glucose and oxygen. Carbon dioxide enters the leaf through small pores called stomata, while water is absorbed by the roots and transported through the xylem.
+
+Photosynthesis has two main stages. The light-dependent reactions happen in the thylakoid membranes, where light energy splits water molecules and releases oxygen as a by-product. These reactions also produce ATP and NADPH, which carry energy to the next stage.
+
+The second stage is the Calvin cycle, which takes place in the stroma of the chloroplast. In the Calvin cycle, the enzyme RuBisCO fixes carbon dioxide, and the energy from ATP and NADPH is used to build glucose.
+
+The rate of photosynthesis depends on limiting factors such as light intensity, carbon dioxide concentration and temperature. Glucose made during photosynthesis is used for respiration, stored as starch, or used to build cellulose for cell walls.
